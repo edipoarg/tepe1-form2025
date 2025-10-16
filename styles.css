@@ -37,25 +37,28 @@ ul {
   color: yellow;
 }
 
-:any-link:visited {
+:visited {
   color: orange;
   text-decoration: none;
 }
 
-:any-link:focus,
-:any-link:hover {
+a:focus,
+a:hover {
   color: black;
   background-color: white;
   text-decoration: none;
 }
 
-h1 > :any-link,
-h1 > :any-link:visited {
+h1 > a,
+h1 > :visited {
   color: white;
   text-decoration: none;
 }
 
-h1 > :any-link:focus,
-h1 > :any-link:hover {
+h1 > a:focus,
+h1 > a:hover,
+h1 > a:visited:focus,
+h1 > a:visited:hover {
   color: black;
 }
+
