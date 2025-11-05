@@ -62,3 +62,22 @@ h1 > a:visited:hover {
   color: black;
 }
 
+section.talleres {
+  color: yellow;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+
+ul.par,
+ul.impar {
+  background-color: #111111;
+  padding: 5px;
+}
+
+.par {
+  color: yellowgreen;
+  display: flex;
+  align-items: flex-end;
+  flex-direction: column;
+}
